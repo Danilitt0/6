@@ -1,0 +1,12 @@
+D:\Вижак\masterpol1\bin\Debug\masterpol1.exe.config
+D:\Вижак\masterpol1\bin\Debug\masterpol1.exe
+D:\Вижак\masterpol1\bin\Debug\masterpol1.pdb
+D:\Вижак\masterpol1\obj\Debug\masterpol1.csproj.AssemblyReference.cache
+D:\Вижак\masterpol1\obj\Debug\masterpol1.Form1.resources
+D:\Вижак\masterpol1\obj\Debug\masterpol1.Properties.Resources.resources
+D:\Вижак\masterpol1\obj\Debug\masterpol1.csproj.GenerateResource.cache
+D:\Вижак\masterpol1\obj\Debug\masterpol1.csproj.CoreCompileInputs.cache
+D:\Вижак\masterpol1\obj\Debug\masterpol1.exe
+D:\Вижак\masterpol1\obj\Debug\masterpol1.pdb
+D:\Вижак\masterpol1\obj\Debug\masterpol1.exe.config
+D:\Вижак\masterpol1\obj\Debug\masterpol1.LoginForm.resources
